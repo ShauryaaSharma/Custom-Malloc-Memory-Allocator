@@ -162,7 +162,3 @@ This project was built to better understand:
 - Runtime allocator design
 
 ---
-
-## License
-
-MIT License
